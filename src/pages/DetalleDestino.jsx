@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation,useParams } from 'react-router'
 import EstadoDisponibilidad from '../components/EstadoDisponibilidad.jsx'
+import { API_BASE_URL } from '../config/api.js'
 
 const consultaGraphQL = `
   query OpcionesDestino($id: ID!) {
@@ -46,7 +47,7 @@ function DetalleDestino() {
       setHoteles([])
 
       try {
-        const respuesta = await fetch(import.meta.env.VITE_API_BASE_URL + '/graphql', {
+        const respuesta = await fetch(API_BASE_URL + '/graphql', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',

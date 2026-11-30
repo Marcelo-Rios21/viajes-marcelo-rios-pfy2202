@@ -5,6 +5,9 @@ module.exports = {
   transform: {
     '^.+\\.[jt]sx?$': 'babel-jest',
   },
+  moduleNameMapper: {
+    '\\.css$': '<rootDir>/src/test/styleMock.js',
+  },
   testMatch: ['**/src/**/*.test.jsx'],
   clearMocks: true,
 }
