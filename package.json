@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "start": "node mock/graphql-server.js",
-    "test": "jest --runInBand"
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand"
   },
   "dependencies": {
     "graphql": "^17.1.0",
@@ -33,6 +33,8 @@
     "babel-jest": "^30.5.2",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
+    "jest-fixed-jsdom": "0.0.11",
+    "msw": "2.12.13",
     "oxlint": "^1.90.0",
     "vite": "^8.3.6"
   }

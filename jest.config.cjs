@@ -1,6 +1,7 @@
 module.exports = {
-  testEnvironment: 'jsdom',
-  setupFilesAfterEnv: ['<rootDir>/jest.setup.cjs'],
+  testEnvironment: 'jest-fixed-jsdom',
+  extensionsToTreatAsEsm: ['.jsx'],
+  setupFilesAfterEnv: ['<rootDir>/jest.setup.js'],
   transform: {
     '^.+\\.[jt]sx?$': 'babel-jest',
   },

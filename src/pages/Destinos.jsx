@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
+import { API_BASE_URL } from '../config/api.js'
 
 function Destinos() {
   const [destinos, setDestinos] = useState([])
@@ -11,7 +12,7 @@ function Destinos() {
 
     async function cargarDestinos() {
       try {
-        const respuesta = await fetch(import.meta.env.VITE_API_BASE_URL + '/destinos', {
+        const respuesta = await fetch(API_BASE_URL + '/destinos', {
           signal: controller.signal,
         })
 
