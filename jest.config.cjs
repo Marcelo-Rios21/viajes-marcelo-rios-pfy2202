@@ -9,5 +9,18 @@ module.exports = {
     '\\.css$': '<rootDir>/src/test/styleMock.js',
   },
   testMatch: ['**/src/**/*.test.jsx'],
+  collectCoverageFrom: [
+    'src/**/*.{js,jsx}',
+    '!src/**/*.test.{js,jsx}',
+    '!src/test/**',
+  ],
+  coverageReporters: ['text'],
+  coverageThreshold: {
+    global: {
+      statements: 60,
+      functions: 60,
+      lines: 60,
+    },
+  },
   clearMocks: true,
 }

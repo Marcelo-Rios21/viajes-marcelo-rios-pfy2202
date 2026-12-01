@@ -117,6 +117,34 @@ Los precios estan expresados en pesos chilenos (CLP).
 
 Las ofertas y disponibilidades son ficticias.
 
+## Pruebas automatizadas
+
+El proyecto utiliza Jest, React Testing Library y Mock Service Worker (MSW).
+
+Se implementaron 13 pruebas automatizadas distribuidas en cinco suites:
+
+- Componente EstadoDisponibilidad.
+- Interceptacion de peticiones REST con MSW.
+- Listado de destinos, enlaces, respuestas vacias y errores REST.
+- Consultas GraphQL de vuelos y hoteles, disponibilidad, respuestas vacias, errores y cambio de destino.
+- Navegacion entre el listado de destinos y su detalle.
+
+Las pruebas utilizan respuestas simuladas mediante MSW. No es necesario iniciar el backend para ejecutarlas.
+
+Ejecutar todas las pruebas:
+
+    npm test
+
+Ejecutar las pruebas y medir cobertura:
+
+    npm test -- --coverage
+
+La configuracion de Jest exige una cobertura global minima del 60 % en Statements, Functions y Lines.
+
+La medicion incluye el codigo JavaScript y JSX de src, excluyendo los archivos de pruebas y sus auxiliares.
+
+El resultado se muestra en la terminal.
+
 ## Verificaciones
 
 Comprobar el codigo:
